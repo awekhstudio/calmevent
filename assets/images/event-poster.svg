@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500">
+  <rect width="1200" height="500" fill="#ece8de"/>
+  <g stroke="#d5d1c6" stroke-width="1.5">
+    <line x1="150" y1="0" x2="150" y2="500"/>
+    <line x1="450" y1="0" x2="450" y2="500"/>
+    <line x1="750" y1="0" x2="750" y2="500"/>
+    <line x1="1050" y1="0" x2="1050" y2="500"/>
+    <line x1="0" y1="250" x2="1200" y2="250"/>
+  </g>
+  <rect x="96" y="76" width="1008" height="348" rx="18" fill="#385243"/>
+  <circle cx="910" cy="250" r="130" fill="#f6f4ee" opacity="0.1"/>
+  <circle cx="910" cy="250" r="82" fill="#f6f4ee" opacity="0.18"/>
+  <g font-family="Georgia, serif" fill="#fdfcf9">
+    <text x="156" y="168" font-size="22" font-family="ui-sans-serif, sans-serif" letter-spacing="4" fill="#e6ece7">OCTOBER 17, 2026 · BANDUNG</text>
+    <text x="156" y="248" font-size="60">Quiet Web Gathering</text>
+    <text x="156" y="308" font-size="26" font-family="ui-sans-serif, sans-serif" fill="#e6ece7">8 sessions · Workshops · Accessible live stream</text>
+  </g>
+</svg>
