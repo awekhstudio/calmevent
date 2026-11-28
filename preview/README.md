@@ -1,7 +1,7 @@
 # Preview assets
 
-Add release screenshots here before publishing:
+Current release cover and responsive screenshots:
 
-- `calmevent-cover.jpg`: 1600 × 900 px social & README cover
-- `calmevent-desktop.jpg`: desktop capture at 1440 px wide
-- `calmevent-mobile.jpg`: mobile capture at 390 px wide
+- `calmevent-cover.png`: 1600 × 960 px social & README cover
+- `calmevent-desktop.png`: desktop capture at 1440 px wide
+- `calmevent-mobile.png`: mobile capture at 390 px wide

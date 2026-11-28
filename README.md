@@ -2,6 +2,8 @@
 
 > A calm and minimal one-page HTML template for workshops, meetups, and micro-conferences.
 
+![CalmEvent cover](preview/calmevent-cover.png)
+
 [Live Demo](https://awekhstudio.github.io/calmevent/) · [Repository](https://github.com/awekhstudio/calmevent)
 
 ## Overview
@@ -9,6 +11,12 @@
 CalmEvent is a dependency-free, single-page HTML template for community gatherings, workshops, and independent conferences. It includes a filterable single-track schedule with timezone switcher, speaker grid, venue accessibility table, pass tiers, `.ics` calendar generator, and FAQ.
 
 The included demo portrays **Quiet Web Gathering 2026**. Replace all placeholder dates, speakers, venue details, and registration links before publishing.
+
+## Preview
+
+| Desktop | Mobile |
+| --- | --- |
+| ![CalmEvent desktop preview](preview/calmevent-desktop.png) | ![CalmEvent mobile preview](preview/calmevent-mobile.png) |
 
 ## Getting Started
 
